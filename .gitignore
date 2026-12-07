@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# --- added for GitHub upload ---
+/.idea
+/.kotlin
+/app/build
+*.pte
+app/src/main/assets/llama_main
+app/src/main/assets/tokenizer.model
+app/google-services.json
+.cxx
