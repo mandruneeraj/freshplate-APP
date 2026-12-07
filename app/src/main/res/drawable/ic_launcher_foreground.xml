@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soft shadow under the plate -->
+    <path android:fillColor="#2E000000" android:pathData="M54,27.5 A29,29 0 1,1 53.99,27.5 Z" />
+    <!-- plate -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,26 A28,28 0 1,1 53.99,26 Z" />
+    <path android:fillColor="#EAF7EF" android:pathData="M54,31 A23,23 0 1,1 53.99,31 Z" />
+    <!-- fork and knife -->
+    <group android:translateX="35.5" android:translateY="35.5" android:scaleX="1.54" android:scaleY="1.54">
+        <path android:fillColor="#0E7A4B" android:pathData="M11,9H9V2H7v7H5V2H3v7c0,2.12 1.66,3.84 3.75,3.97V22h2.5v-9.03C11.34,12.84 13,11.12 13,9V2h-2V9zM16,6v8h2.5v8H21V2C18.24,2 16,4.24 16,6z" />
+    </group>
+    <!-- leaf -->
+    <group android:translateX="66" android:translateY="24" android:rotation="8">
+        <path android:fillColor="#7EE081" android:strokeColor="#FFFFFF" android:strokeWidth="1.6" android:strokeLineJoin="round"
+            android:pathData="M0,0 C7,-3 13,1 13,9 C5,11 0,7 0,0 Z" />
+    </group>
+</vector>
