@@ -23,3 +23,17 @@ Android app (Kotlin, Jetpack Compose) for food and nutrition assessment. Part of
 - Microsoft sign-in needs your own Azure app registration; edit `app/src/main/res/raw/msal_config.json` and the manifest redirect.
 - Nutrition values are estimates, not medical advice.
 - See `WEEKLY_LOG.md` for the weekly progress log.
+
+## WhatsApp assistant (`whatsapp_bot/`)
+The assistant uses the same food logic as the app (identifies food from text or a photo, looks up or estimates nutrition, remembers the conversation per phone number).
+
+- `app.py` (Python, Flask): the bot. It has a browser demo, an official WhatsApp Cloud API webhook (`/webhook`) and a Twilio sandbox route (`/twilio`).
+- `bridge.js` (Node.js, whatsapp-web.js): unofficial bridge that links a WhatsApp Web session to the bot.
+
+**Run it**
+1. `cd whatsapp_bot`, then `pip install -r requirements.txt` and `npm install`.
+2. Copy `.env.example` to `.env` and add your own values (real keys are not in this repository). A Gemini key is optional; without it the bot uses its built-in food table.
+3. Start the bot with `python app.py` and the bridge with `npm start` (or edit and double-click `start_freshplate.bat`). Scan the QR code once under WhatsApp > Linked devices.
+4. For the official route, create a Meta app with WhatsApp, put the token and phone number ID in `.env`, and set `https://<your-public-url>/webhook` as the webhook.
+
+**Status:** the bridge works end to end (see the report, Section 3.3). The official Meta route was tested with Meta's test number, but messages were not delivered and Meta returned error 131031 (business account locked); production use needs business verification.

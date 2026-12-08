@@ -1,0 +1,16 @@
+{
+  "name": "freshplate-whatsapp-bridge",
+  "version": "1.0.0",
+  "description": "Links a real WhatsApp account to the FreshPlate bot server",
+  "main": "bridge.js",
+  "scripts": {
+    "start": "node bridge.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.34.8",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "allowScripts": {
+    "puppeteer@24.38.0": true
+  }
+}

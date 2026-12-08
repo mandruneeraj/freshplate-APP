@@ -23,3 +23,10 @@ app/src/main/assets/llama_main
 app/src/main/assets/tokenizer.model
 app/google-services.json
 .cxx
+
+# WhatsApp bot (never commit these)
+whatsapp_bot/.env
+whatsapp_bot/node_modules/
+whatsapp_bot/.wa_session/
+whatsapp_bot/.wwebjs_cache/
+whatsapp_bot/.wwebjs_auth/
